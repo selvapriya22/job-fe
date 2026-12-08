@@ -79,7 +79,8 @@ const Display = () => {
   const onEditClick = async () => {
     try {
       let apiResponse = await axios.put(
-        `https://job-be-st3w.onrender.com/jobDatas/${(singleData.id, singleData)}`,
+        `https://job-be-st3w.onrender.com/jobDatas/${singleData.id}`,
+        singleData,
       );
       if (apiResponse.status) {
         getJobData();
