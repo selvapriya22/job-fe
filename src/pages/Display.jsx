@@ -228,9 +228,9 @@ const Display = () => {
               }
             />
           </Box>
-        </Box>
 
-        <Button onClick={onEditClick}>EDIT</Button>
+          <Button onClick={onEditClick}>EDIT</Button>
+        </Box>
       </Modal>
     </>
   );
